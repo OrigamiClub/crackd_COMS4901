@@ -196,7 +196,7 @@ export default async function Home({ searchParams }: PageProps<"/">) {
   const tabs = [ALL_VIEW, ...FILTERS.filter((f) => f.key !== "activity")];
   const view = filter ?? ALL_VIEW;
   const toolbar = user ? (
-    <nav className="flex flex-wrap items-center gap-1 self-start rounded-full border border-black/10 p-1 dark:border-white/15">
+    <nav className="flex flex-wrap items-center gap-1 rounded-full border border-black/10 p-1 dark:border-white/15">
       {tabs.map((t) => {
         const active = (filter?.key ?? null) === t.key;
         return (
@@ -382,11 +382,11 @@ export default async function Home({ searchParams }: PageProps<"/">) {
         </h1>
       }
       actions={actions}
+      toolbar={toolbar}
       panel={panel}
       hasNew={hasNew}
       initialOpen={panelOpen}
     >
-      {toolbar}
       {user ? (
         <p className="-mt-2 text-sm opacity-75">{view.description}</p>
       ) : (
