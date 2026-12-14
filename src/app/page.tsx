@@ -384,8 +384,11 @@ export default async function Home({ searchParams }: PageProps<"/">) {
                 cracks={{}}
                 compact
               />
-              <Link href="/humor" className="btn-outline shrink-0">
-                Explore your humor map →
+              <Link
+                href="/humor"
+                className="btn-outline shrink-0 whitespace-nowrap"
+              >
+                Explore humor map →
               </Link>
             </section>
             <Link
